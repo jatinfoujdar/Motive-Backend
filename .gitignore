@@ -1,0 +1,57 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Go ---
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+
+# Go workspace file (if using local multi-module work)
+go.work.sum
+
+# --- iOS / Xcode ---
+# Build folder
+build/
+DerivedData/
+
+# Xcode user-specific & temporary files
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods / Carthage / SPM build artifacts
+Pods/
+Carthage/Build/
+.build/
+
+# Swift Package Manager / Xcode package caches
+Packages/
+Package.resolved
