@@ -1,9 +1,11 @@
 # OS & Editor files
 .DS_Store
+._*
 Thumbs.db
 *.swp
 *.swo
 *~
+
 .idea/
 .vscode/*
 !.vscode/settings.json
